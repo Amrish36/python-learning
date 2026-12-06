@@ -36,3 +36,8 @@ enemies = [
 ]
 strong_enemies = [e["name"] for e in enemies if e["hp"] >= 50]
 print("Strong enemies (HP >= 50):", strong_enemies)
+
+# 5. Amrish's exercise
+dumb = [10, 25, 72.5, 181.25]
+ahh = [z / 2.5 for z in dumb]
+print("Amrish's exercise:", ahh)
