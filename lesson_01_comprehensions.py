@@ -45,3 +45,6 @@ print("Amrish's exercise 1:", ahh)
 dumb2 = [10, 25, 72.5, 181.25, 453.125]
 ahh2 = [z / 2.5 for z in dumb2 if z != 181.25]
 print("Amrish's exercise 2:", ahh2)
+
+ahh3 = [z * 3.658492175642012543598657425324932 for z in dumb2]
+print("Amrish's exercise 3:", ahh3)
