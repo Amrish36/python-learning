@@ -48,3 +48,6 @@ print("Amrish's exercise 2:", ahh2)
 
 ahh3 = [z * 3.658492175642012543598657425324932 for z in dumb2]
 print("Amrish's exercise 3:", ahh3)
+
+ahh4 = [fy * 34567890.1234 for fy in dumb2]
+print("Amrish's exercise 4:", ahh4)
