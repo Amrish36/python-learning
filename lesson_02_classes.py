@@ -44,3 +44,17 @@ class SimpleNeuron:
 
 neuron = SimpleNeuron(weight=2.0, bias=5.0)
 print("Neuron prediction for x=10:", neuron.predict(10))
+
+
+# --- Amrish's exercise ---
+class Simpledneutorn:
+    def __init__(self, bias, weight):
+        self.bias = bias
+        self.weight = weight
+
+    def amt(self, x):
+        return (self.weight * x) + self.bias
+
+
+neutorn = Simpledneutorn(weight=6.0, bias=5.1)
+print("Amrish's neuron output:", neutorn.amt(10))
